@@ -19,6 +19,12 @@ Nele usamos a função `printf()` para mostrar uma mensagem na tela.
 #include <stdio.h>
 
 int main() {
-    printf("Olá, Mundo!\n");
+    int num;
+
+    printf("Digite um número: ");
+    scanf("%d", &num);
+
+    printf("O numero digitado foi: %d", num);
+
     return 0;
 }
